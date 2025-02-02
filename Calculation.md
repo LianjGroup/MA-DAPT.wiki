@@ -3,7 +3,7 @@ Processed files are saved in processed location
 
 ### Instructions 
 To use the tab:
-1. Select raw material to use
+1. Select raw materials
 2. Enter critical stress
 3. Select either calculate or modified
 
