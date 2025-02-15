@@ -5,9 +5,6 @@ Processed files are saved in processed location
 To use the tab:
 1. Select raw material
 2. Enter critical stress
-3. Select either calculate or modified
+3. Select either calculate or modified depending on the yield stress
 
-#### Calculation
-Find out what they actually do different
-
-#### Modified
+ 
