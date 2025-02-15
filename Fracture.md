@@ -1,21 +1,26 @@
-### Instructions
+## Instructions
 
 1. Select raw material
 2. Select test
 3. Select function
 
-### Functions
+## Functions
 
-#### Confirm
+### Confirm
 
-#### Summary
+Shows values for each tests separately
 
-#### Force Dir
+### Summary
+Shows tests in one graph
+### ForceComp
+Shows how values of different tests compare separately
+### Direction Comp
+Shows how values of different tests compare 
 
-#### Displacement Dir
+### Compare
+Compares specific tests of different materials
 
-#### Compare Dir
-
-#### Confirm Comp
-
-#### Sum Comp
+### Displacement/Dir
+Show displacement for different angles 
+### Force/Dir
+Show forcevfor different angles 
