@@ -1,4 +1,7 @@
-The release gives a compressed file which gives the default structure when extracted.
+ When the Zipfile is compressed the folder will have the following strucuture
+
+![image](https://github.com/user-attachments/assets/64142703-22d3-441f-8dbb-974ef485d61e)
+
 
 ## Data Bank
 ### Raw excel files
@@ -20,9 +23,11 @@ These file only contain:
 Currently only SDB data is stored
 
 ## Saved
-This folder is the default location for saved images.
+This folder is the default location for saving images. Additionally, when a image is copied to clipboard it is temporary stored in the folder
 
-When a image is copied to clipboard it is temporary stored in the folder
+## Config 
+The config file contains the current settings. 
 
-
-
+NOTE: The program cannot work without the config file
+## Final GUI
+Exe file that opens the program
